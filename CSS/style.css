@@ -1,0 +1,22 @@
+body
+{
+    font-family: "prompt";
+}
+
+.form-control:focus ,
+.form-select:focus
+{
+    box-shadow: none;
+    border-color: #4ca1af !important;
+}
+
+.fa-trash-can:hover
+{
+    animation: fa-shake 1s 1s linear;
+}
+
+.product-img-container
+{
+    height: 150px;
+    overflow: hidden;
+}
